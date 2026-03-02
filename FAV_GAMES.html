@@ -1,0 +1,155 @@
+<DOCTYPE html>
+<html>
+  <head>
+    <title>MIZUU'S FAVORITE GAMES</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: sans-serif;
+            text-align: left;
+            padding: 20px;
+            background: linear-gradient(to bottom, black, purple);
+            animation: fadeIn 1s ease-in;
+        }
+
+        h1 {
+            color: #9B30ff;
+            font-family: Arial, sans-serif;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #9370BD;
+        }
+
+        p {
+            text-indent: 40px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        div.section {
+            margin-top: 30px;
+            padding: 10px;
+            border-top: 1px solid #9370BD;
+        }
+
+        nav {
+            background-color: #111;
+            padding:15px;
+            text-align: center;
+            box-shadow: 0 0 10px #930Bff;
+            margin-bottom: 50px;
+        }
+
+        nav a {
+            color: #9370BD;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+            text-shadow:0 0 10px #930Bff;
+        }
+
+      @keyframes fadeIn {
+        from { opacity:0 ;}
+        to { opacity:1 ;}
+    }
+
+.review-box {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.stars span {
+    font-size: 35px;
+    cursor: pointer;
+    color: gray;
+    transition: 0.3s;
+}
+
+.stars span.active {
+    color: gold;
+}
+
+#average {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+    </style>
+
+  </head>
+<body>
+  
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="ABOUT.html">ABOUT</a>
+        <a href="CREDITS.html">CREDITS</a>
+        <a href="INFO.html">INFO</a>
+    </nav>
+
+    <h1>Mizuuu’s FAVORITE GAMES</h1>
+  
+    <div class="section">
+        <h2>MOBILE LEGENDS(MLBB)</h2>
+        <p>For Mizuuu, MLBB isn’t just a game—it’s a battlefield of strategy, skill, and pure adrenaline. Every match is a chance to test his reflexes, outsmart opponents, and show off his epic hero picks. He loves the rush of climbing ranks, the thrill of landing perfect combos, and the satisfaction of turning the tide for his team. MLBB gives him that “I got this” feeling, a mix of fun and challenge that keeps him coming back for more, ready to dominate the battlefield with style.</p>
+    </div>
+
+    <div class="section">
+        <h2>POPPY PLAYTIME(PP)</h2>
+        <p>Mizuuu also has a love for thrills and creepy fun, which is why Poppy Playtime captures his excitement perfectly. The eerie atmosphere, the mysterious puzzles, and the occasional jumpscare make his heart race in the best way possible. It’s not just about fear—it’s about curiosity, exploring the unknown, and testing his courage. Every room in Poppy Playtime is a challenge that sharpens his problem-solving skills while giving him that satisfying shiver of excitement he secretly loves.</p>
+    </div>
+
+    <div class="section">
+        <h2>MINECRAFT(MCPE)</h2>
+        <p>Minecraft is Mizuuu’s ultimate playground of creativity and imagination. Here, he builds, explores, and experiments without limits. Whether it’s crafting epic structures, mining for rare resources, or surviving the night against monsters, Minecraft lets him shape his own world. It’s a space where his mind can run wild, ideas come to life, and every block stacked is a little victory. For Bunso, it’s more than a game—it’s a canvas where fun meets invention, and the adventure never ends.</p>
+    </div>
+
+    <hr>
+<p style="text-align:center; margin-top:40px;">
+© 2026 MIZUUU Official Website 🌙
+</p>
+
+<div class="review-box">
+    <div class="stars">
+        <span data-value="1">★</span>
+        <span data-value="2">★</span>
+        <span data-value="3">★</span>
+        <span data-value="4">★</span>
+        <span data-value="5">★</span>
+    </div>
+
+    <p id="average">Rating: 0</p>
+</div>
+
+<script>
+let stars = document.querySelectorAll(".stars span");
+let averageText = document.getElementById("average");
+
+stars.forEach(star => {
+    star.addEventListener("click", function() {
+        let value = this.getAttribute("data-value");
+
+        stars.forEach(s => {
+            s.classList.remove("active");
+        });
+
+        for (let i = 0; i < value; i++) {
+            stars[i].classList.add("active");
+        }
+
+        averageText.innerText = "Rating: " + value + " / 5";
+    });
+});
+</script>
+
+</body>
+</html>

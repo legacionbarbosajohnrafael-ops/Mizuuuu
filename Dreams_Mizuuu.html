@@ -1,0 +1,148 @@
+<DOCTYPE html>
+<html>
+  <head>
+    <title>MIZUU'S DREAMS ABOUT</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: sans-serif;
+            text-align: left;
+            padding: 20px;
+            background: linear-gradient(to bottom, black, purple);
+            animation: fadeIn 1s ease-in;
+        }
+
+        h1 {
+            color: #9B30ff;
+            font-family: Arial, sans-serif;
+            margin-bottom: 30px;
+        }
+
+        p {
+            text-indent: 40px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        div.section {
+            margin-top: 30px;
+            padding: 10px;
+            border-top: 1px solid #9370BD;
+        }
+
+        nav {
+            background-color: #111;
+            padding:15px;
+            text-align: center;
+            box-shadow: 0 0 10px #930Bff;
+            margin-bottom: 50px;
+        }
+
+        nav a {
+            color: #9370BD;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+            text-shadow:0 0 10px #930Bff;
+        }
+
+      @keyframes fadeIn {
+        from { opacity:0 ;}
+        to { opacity:1 ;}
+    } 
+  
+.review-box {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.stars span {
+    font-size: 35px;
+    cursor: pointer;
+    color: gray;
+    transition: 0.3s;
+}
+
+.stars span.active {
+    color: gold;
+}
+
+#average {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+    </style>
+
+  </head>
+<body>
+  
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="ABOUT.html">ABOUT</a>
+        <a href="CREDITS.html">CREDITS</a>
+        <a href="INFO.html">INFO</a>
+    </nav>
+
+    <h1>Mizuuu’s Future: Hacking Life and Chasing Dreams</h1>
+  
+    <div class="section">
+        <p>J*** R*f***, or Mizuuu, is a dreamer who sees the world as a place full of endless possibilities. Even at fifteen, he already has a clear vision of what he wants in life. His heart beats for technology and computers, imagining a future where he can master IT and create solutions that can help people. Every day, Mizuuu learns and explores, fueled by curiosity and the excitement of discovering something new, never letting challenges slow him down.</p>
+    </div>
+
+    <div class="section">
+        <p>Mizuuu dreams of becoming a skilled IT specialist, someone respected for knowledge, creativity, and problem-solving. He sees himself working on complex systems, coding, and designing programs that make life easier and more fun. But beyond the technical skills, Bunso values personal growth; he wants to be confident, professional, and mature, while still keeping his playful and energetic personality alive. He knows that dreams require patience, effort, and constant learning, and he embraces the journey wholeheartedly.</p>
+    </div>
+
+    <div class="section">
+        <p>More than just career goals, Mizuuu dreams of a life full of happiness and meaningful connections. He wants to surround himself with supportive people, share laughter, and create memories that inspire him to keep moving forward. Through every late-night thought and every exciting plan, Mizuuu’s dreams shine brightly, reflecting a spirit that is unstoppable, passionate, and ready to conquer the future with heart and joy.</p>
+    </div>
+
+    <hr>
+<p style="text-align:center; margin-top:40px;">
+© 2026 MIZUUU Official Website 🌙
+</p>
+
+<div class="review-box">
+    <div class="stars">
+        <span data-value="1">★</span>
+        <span data-value="2">★</span>
+        <span data-value="3">★</span>
+        <span data-value="4">★</span>
+        <span data-value="5">★</span>
+    </div>
+
+    <p id="average">Rating: 0</p>
+</div>
+
+<script>
+let stars = document.querySelectorAll(".stars span");
+let averageText = document.getElementById("average");
+
+stars.forEach(star => {
+    star.addEventListener("click", function() {
+        let value = this.getAttribute("data-value");
+
+        stars.forEach(s => {
+            s.classList.remove("active");
+        });
+
+        for (let i = 0; i < value; i++) {
+            stars[i].classList.add("active");
+        }
+
+        averageText.innerText = "Rating: " + value + " / 5";
+    });
+});
+</script>
+
+</body>
+</html>

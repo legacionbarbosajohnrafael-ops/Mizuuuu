@@ -1,0 +1,140 @@
+<DOCTYPE html>
+<html>
+  <head>
+    <title>MIZUUU'S HOBBIES</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: sans-serif;
+            text-align: left;
+            padding: 20px;
+            background: linear-gradient(to bottom, black, purple);
+            animation: fadeIn 1s ease-in;
+        }
+
+        h1 {
+            color: #9B30ff;
+            font-family: Arial, sans-serif;
+            margin-bottom: 30px;
+        }
+
+        p {
+            text-indent: 40px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        div.section {
+            margin-top: 30px;
+            padding: 10px;
+            border-top: 1px solid #9370BD;
+        }
+
+        nav {
+            background-color: #111;
+            padding:15px;
+            text-align: center;
+            box-shadow: 0 0 10px #930Bff;
+            margin-bottom: 50px;
+        }
+
+        nav a {
+            color: #9370BD;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+            text-shadow:0 0 10px #930Bff;
+        }
+
+      @keyframes fadeIn {
+        from { opacity:0 ;}
+        to { opacity:1 ;}
+    }
+
+.review-box {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.stars span {
+    font-size: 35px;
+    cursor: pointer;
+    color: gray;
+    transition: 0.3s;
+}
+
+.stars span.active {
+    color: gold;
+}
+
+#average {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+    </style>
+
+  </head>
+<body>
+  
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="ABOUT.html">ABOUT</a>
+        <a href="CREDITS.html">CREDITS</a>
+        <a href="INFO.html">INFO</a>
+    </nav>
+
+    <h1>Mizuuu’s Hobbies</h1>
+  
+    <div class="section">
+        <p>Mizuuu’s hobbies are a perfect mix of curiosity, creativity, and pure excitement, reflecting his vibrant personality and love for exploring new things. From spending hours tinkering with gadgets and computers, learning how things work, to diving into coding or tech experiments, he’s always hungry to discover something new and challenging. But it’s not all just technical, he also finds joy in music, whether it’s vibing to emotional songs that make him feel deeply or just getting lost in beats that lift his mood. Gaming is another big part of his hobbies, from intense MLBB battles that test his strategy and reflexes, to exploring mysterious worlds in Poppy Playtime, and building epic creations in Minecraft, where imagination knows no limits. Every hobby he pursues isn’t just a pastime, it’s a way to grow, express himself, and push boundaries while having fun. Bunso approaches each hobby with passion, dedication, and a unique energy that makes every moment exciting, proving that even in small things, he finds adventure, learning, and joy.</p>
+    </div>
+
+    <hr>
+<p style="text-align:center; margin-top:40px;">
+© 2026 MIZUUU Official Website 🌙
+</p>
+
+<div class="review-box">
+    <div class="stars">
+        <span data-value="1">★</span>
+        <span data-value="2">★</span>
+        <span data-value="3">★</span>
+        <span data-value="4">★</span>
+        <span data-value="5">★</span>
+    </div>
+
+    <p id="average">Rating: 0</p>
+</div>
+
+<script>
+let stars = document.querySelectorAll(".stars span");
+let averageText = document.getElementById("average");
+
+stars.forEach(star => {
+    star.addEventListener("click", function() {
+        let value = this.getAttribute("data-value");
+
+        stars.forEach(s => {
+            s.classList.remove("active");
+        });
+
+        for (let i = 0; i < value; i++) {
+            stars[i].classList.add("active");
+        }
+
+        averageText.innerText = "Rating: " + value + " / 5";
+    });
+});
+</script>
+
+</body>
+</html>
